@@ -4,7 +4,7 @@
 
 > 本仓库仅存放可公开分享的通用模板、代码、皮肤与配方；个人隐私原片、账单原图与个人声音参考音频请放在仓库外的私有目录中。
 >
-> **在线预览站（4 套皮肤 + 10 套实时动效风格）**：https://liluyan.github.io/ai-video-kit/ （本地可直接打开 [`docs/index.html`](docs/index.html)）
+> **在线预览站（4 套皮肤 + 10 套实时动效风格）**：https://lorin789.github.io/ai-video-kit/ （本地可直接打开 [`docs/index.html`](docs/index.html)）
 
 ## 目录结构
 
