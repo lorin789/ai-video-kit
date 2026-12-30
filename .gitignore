@@ -2,6 +2,8 @@
 node_modules/
 UPGRADE_V2_REPORT.md
 codex_upgrade_last_msg.md
+codex_review_tool_last_msg.md
+/tools/video-review/review_notes/
 _upgrade_brief.md
 *.log
 *.mp4

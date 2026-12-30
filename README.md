@@ -38,6 +38,8 @@ ai-video-kit/
 
 按 [导演 Skill 2.0](skills/tech-video-director/SKILL.md) 执行。HyperFrames 负责视觉策划和最终分镜，Video Talkcraft 提供源码动效配方，Remotion 负责字幕对齐、60fps 渲染和可编辑工作台。本机的 Skill 入口与安装来源记录在 [动效索引](motion-library/catalog.json)。
 
+[本地视频审片台](tools/video-review/REVIEW_TOOL_REPORT.md) 支持在浏览器里逐帧审阅 60fps 成片，画框标注并导出带截图的 AI 修改指令。
+
 ## 扩展推荐
 
 以下两项按需启用，暂未安装。
